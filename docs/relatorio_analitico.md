@@ -23,7 +23,7 @@ Todos os números deste relatório foram calculados no notebook [`analise_chamad
 
 **O que isso significa para a gestão:**
 - **60%** dos chamados foram reabertos pelo menos uma vez, e **46,67%** passam de 2 h, que adotamos como SLA hipotético.
-- O problema está concentrado em um **perfil de chamado crítico**: prioridade Alta, Pagamento ou Sistema, com muitas interações e reaberturas. São 6 dos 15 chamados.
+- O problema está concentrado em um **perfil de chamado crítico**: prioridade Alta, tempo acima de 2 h e, na maioria dos casos, 2 ou mais reaberturas. São 6 dos 15 chamados que disparam o alerta da seção 10.2: 5 de Pagamento ou Sistema (nível Crítico) e 1 de Relatório (1010, nível Atenção).
 - **Limite importante:** interações, reaberturas, tempo e satisfação estão todos fortemente correlacionados entre si (|r| > 0,95), e as categorias se sobrepõem (todo chamado por Telefone é de prioridade Alta). Por isso, **não é possível dizer qual característica causa a demora ou a insatisfação**. Os dados mostram associação, não causa, e são apenas 15 registros.
 
 **Recomendações principais** (seção 10): acompanhar taxa de reabertura e interações por chamado como indicadores; alertar a gestão na **segunda reabertura** ou quando um chamado de prioridade Alta passar do SLA; definir **metas de SLA por prioridade**; ampliar a base, com datas reais e o texto dos chamados, antes de qualquer automação.
@@ -135,7 +135,7 @@ O resultado depende muito do limite. Por isso, a seção 10.6 propõe metas por 
 
 ![Evolução semanal (datas simuladas)](../figuras/03_evolucao_semanal_datas_simuladas.png)
 
-O volume fica entre 3 e 4 chamados por semana. O tempo médio semanal oscila conforme a quantidade de chamados de prioridade Alta em cada semana: 1, 2, 1 e 2, respectivamente. Ou seja, a oscilação reflete o **mix de prioridades**, e não uma mudança no tempo.
+O volume fica entre 3 e 4 chamados por semana. O tempo médio semanal oscila conforme a quantidade de chamados de prioridade Alta em cada semana: 1, 2, 1 e 2, respectivamente. Ou seja, a oscilação acompanha o **mix de prioridades** de cada semana. Como as datas são simuladas, não é possível avaliar tendência.
 
 ---
 
@@ -258,7 +258,7 @@ Aplicamos a regra do IQR (1,5 × IQR) e o z-score (|z| > 3) às quatro variávei
 ## 9. Conclusões e limitações
 
 **Conclusões:**
-1. Tempo de atendimento e satisfação andam em sentidos opostos: quanto mais longo o atendimento, pior a avaliação (ρ = −0,979).
+1. Tempo de atendimento e satisfação andam em sentidos opostos: atendimentos mais longos estão associados a avaliações piores (ρ = −0,979).
 2. Os chamados mais longos e mais mal avaliados são os de **prioridade Alta**, com **mais interações** e **mais reaberturas**, concentrados em **Pagamento/Sistema** e no canal **Telefone**.
 3. A **reabertura** é um sinal claro: todos os chamados com 2 ou mais reaberturas tiveram satisfação ≤ 2.
 4. A taxa de reabertura (60%) e a proporção acima de 2 h (46,67%) são altas e merecem acompanhamento contínuo.
@@ -325,7 +325,7 @@ O dashboard entregue ([`index.html`](index.html)) mostra os 7 KPIs (total, TMA, 
 
 ### 10.6 Indicadores de SLA (16.6)
 
-**Regra para a meta:** percentil 75 do tempo de cada prioridade, arredondado para cima ao múltiplo de 30 min. A meta é cumprida por cerca de 3/4 dos chamados atuais: desafiadora, mas viável.
+**Regra para a meta:** percentil 75 do tempo de cada prioridade, arredondado para cima ao múltiplo de 30 min. Hoje, 13 dos 15 chamados (86,67%) ficam dentro da meta da sua prioridade e, em cada prioridade, pelo menos 75% ficam dentro, porque a meta não é menor que o P75 do grupo: desafiadora, mas viável.
 
 | Prioridade | n | Mediana (min) | P75 (min) | P90 (min) | Máximo (min) | **Meta sugerida** | Dentro da meta hoje |
 |---|---|---|---|---|---|---|---|

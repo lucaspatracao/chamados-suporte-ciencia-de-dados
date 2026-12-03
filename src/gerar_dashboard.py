@@ -23,7 +23,7 @@ from dados import (  # noqa: E402
 
 DESTINO = RAIZ / "docs" / "index.html"
 SLA_MIN = 120
-AUTOR = "lucaspatracao"
+AUTOR = "Lucas Nunes Patracão"
 
 
 def carregar_base_completa() -> pd.DataFrame:
