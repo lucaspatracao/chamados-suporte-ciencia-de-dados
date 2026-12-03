@@ -1,0 +1,16 @@
+chamado,categoria,prioridade,canal,interacoes,reaberturas,tempo_min,satisfacao
+1001,Login,Baixa,Portal,2,0,35,5
+1002,Sistema,Média,E-mail,4,1,90,4
+1003,Pagamento,Alta,Telefone,7,2,180,2
+1004,Login,Baixa,Portal,1,0,25,5
+1005,Sistema,Alta,Chat,6,2,210,2
+1006,Relatório,Média,E-mail,3,0,75,4
+1007,Pagamento,Alta,Telefone,8,3,250,1
+1008,Login,Média,Chat,3,0,60,4
+1009,Sistema,Baixa,Portal,2,0,40,5
+1010,Relatório,Alta,Chat,5,1,150,3
+1011,Pagamento,Média,E-mail,5,1,130,3
+1012,Login,Baixa,Portal,1,0,30,5
+1013,Sistema,Alta,Telefone,9,3,280,1
+1014,Relatório,Média,Chat,4,1,110,3
+1015,Pagamento,Alta,Telefone,7,2,220,2
