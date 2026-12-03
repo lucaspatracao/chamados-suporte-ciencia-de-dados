@@ -1,7 +1,7 @@
 # Relatório Analítico: Chamados de Suporte
 
 **Atividade Integradora II · UC Ciência de Dados · Tecnólogo em ADS · SENAI Antonio Adolpho Lobbe (São Carlos/SP)**
-**Autor:** lucaspatracao · **Data:** 03/12/2026 · **Público:** gestão do suporte
+**Autor:** Lucas Nunes Patracão · **Data:** 03/12/2026 · **Público:** gestão do suporte
 
 > **Pergunta do desafio:** *Quais características dos chamados estão relacionadas ao aumento do tempo de atendimento e à redução da satisfação dos usuários?*
 

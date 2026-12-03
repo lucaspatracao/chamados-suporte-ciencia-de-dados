@@ -86,6 +86,7 @@ python src/dados.py              # valida a base e gera data/chamados_com_data.c
 jupyter notebook                 # abre o notebook (ou use o comando abaixo)
 jupyter nbconvert --to notebook --execute --inplace analise_chamados.ipynb   # executa tudo
 python src/gerar_dashboard.py    # gera docs/index.html
+python src/conferir_relatorio.py # confere os números do relatório contra o notebook
 ```
 
 Depois, abra `docs/index.html` no navegador. É preciso internet para carregar o Plotly.js.
@@ -100,7 +101,8 @@ chamados-suporte-ciencia-de-dados/
 │   └── chamados_com_data.csv   # base completa, com data de abertura simulada
 ├── src/
 │   ├── dados.py                # carga, validação (asserts) e data simulada
-│   └── gerar_dashboard.py      # gera docs/index.html a partir do CSV
+│   ├── gerar_dashboard.py      # gera docs/index.html a partir do CSV
+│   └── conferir_relatorio.py   # confere os números do relatório contra o notebook
 ├── figuras/                    # gráficos em PNG (150 dpi)
 ├── docs/
 │   ├── index.html              # dashboard (GitHub Pages)
@@ -125,4 +127,4 @@ chamados-suporte-ciencia-de-dados/
 
 ## Equipe e contato
 
-**lucaspatracao** · [LinkedIn](https://www.linkedin.com/in/lucas-nunes-patracao2/) · [GitHub](https://github.com/lucaspatracao)
+**Lucas Nunes Patracão** · [LinkedIn](https://www.linkedin.com/in/lucas-nunes-patracao2/) · [GitHub](https://github.com/lucaspatracao)
