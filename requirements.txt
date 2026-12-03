@@ -1,0 +1,8 @@
+# Bibliotecas da análise (versões mínimas)
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+
+# Para rodar e executar o notebook localmente (no Google Colab já vem instalado)
+jupyter>=1.0
